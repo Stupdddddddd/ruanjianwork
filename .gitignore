@@ -1,0 +1,17 @@
+**/.hvigor/
+**/.gradle/
+**/build/
+**/node_modules/
+**/.idea/
+**/oh_modules/
+**/local.properties
+**/oh-package-lock.json5
+*.p12
+*.apk
+*.hap
+*.jks
+*.keystore
+*.cer
+.env*
+.DS_Store
+
